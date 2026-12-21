@@ -4,9 +4,13 @@
 
 ## Задания
 
+## Задания
+
 | № | Задание | Данные | Ноутбук |
 |---|---|---|---|
 | 1 | Предсказание рекомендации авиакомпании пассажиром на основе отзывов (бинарная классификация: kNN, логистическая регрессия, дерево решений, случайный лес, градиентный бустинг) | [Skytrax Airline Reviews](https://www.kaggle.com/datasets/efehandanisman/skytrax-airline-reviews) | [task1/airline_reviews_ml.ipynb](task1/airline_reviews_ml.ipynb) |
+| 2 | Кластеризация отзывов без целевой метки (`KMeans`, `DBSCAN`, `AgglomerativeClustering`), визуализация через `PCA` и сравнение кластеров с истинными метками `y` (ветка `lab6-clustering`, блок кластеризации добавлен после разбиения выборки на `train`/`test`) | [Skytrax Airline Reviews](https://www.kaggle.com/datasets/efehandanisman/skytrax-airline-reviews) | [task1/lab6_clustering.ipynb](https://github.com/KrymovaKD/ML/blob/lab6-clustering/task1/lab6_clustering.ipynb) |
+
 
 ## Запуск
 
